@@ -89,6 +89,9 @@ dependencies:
   generate-react-cli:
     specifier: ^8.4.0
     version: 8.4.1
+  gridjs:
+    specifier: ^6.2.0
+    version: 6.2.0
   gridjs-react:
     specifier: ^6.1.1
     version: 6.1.1(gridjs@6.2.0)(react@18.3.1)
