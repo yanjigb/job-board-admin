@@ -38,7 +38,7 @@
     "filepond": "^4.30.6",
     "filepond-plugin-image-exif-orientation": "^1.0.11",
     "filepond-plugin-image-preview": "^4.6.12",
-    "firebase": "^10.7.2",
+    "firebase": "^12.10.0",
     "fullcalendar": "^6.1.10",
     "generate-react-cli": "^8.4.0",
     "gridjs": "^6.2.0",
